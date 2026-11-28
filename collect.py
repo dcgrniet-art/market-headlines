@@ -5,7 +5,6 @@ import xml.etree.ElementTree as ET
 
 FEEDS = [  # markets-only feeds; any that fail are skipped and listed in "errors"
     ("Bloomberg", "https://feeds.bloomberg.com/markets/news.rss"),
-    ("WSJ", "https://feeds.a.dj.com/rss/RSSMarketsMain.xml"),
     ("Financial Times", "https://www.ft.com/markets?format=rss"),
     ("CNBC", "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=15839069"),
     ("CNBC", "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=20910258"),
@@ -54,7 +53,9 @@ for src, url in FEEDS:
     try: items += fetch(src, url)
     except Exception as e: errors.append(f"{src}: {type(e).__name__}")
 cutoff = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(days=4)).strftime("%Y-%m-%dT%H:%M:%SZ")
-items = [x for x in items if x["time"] and x["time"] >= cutoff]  # fresh news only; some feeds carry years-old items
+items = [x for x in items if x["time"] and x["time"] >= cutoff]
+AD = re.compile(r"(\d+% off|\bsale\b|subscribe|sign up|black friday deal|cyber monday deal|limited time|InvestingPro|AI-picked|ProPicks|\bpromo\b|sponsored)", re.I)
+items = [x for x in items if not AD.search(x["title"])]  # drop publisher ads  # fresh news only; some feeds carry years-old items
 seen, uniq = set(), []
 for x in sorted(items, key=lambda x: x["time"] or "", reverse=True):
     k = re.sub(r"\W+", "", x["title"].lower())[:80]
