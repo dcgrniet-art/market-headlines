@@ -6,7 +6,7 @@ import xml.etree.ElementTree as ET
 FEEDS = [
     ("CNBC", "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114"),
     ("CNBC Markets", "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=15839069"),
-    ("MarketWatch", "https://feeds.content.dowjones.io/public/rss/mw_marketpulse"),
+    ("MarketWatch", "https://feeds.content.dowjones.io/public/rss/mw_topstories"),
     ("Yahoo Finance", "https://finance.yahoo.com/news/rssindex"),
     ("Federal Reserve", "https://www.federalreserve.gov/feeds/press_all.xml"),
     ("SEC", "https://www.sec.gov/news/pressreleases.rss"),
@@ -47,6 +47,8 @@ items, errors = [], []
 for src, url in FEEDS:
     try: items += fetch(src, url)
     except Exception as e: errors.append(f"{src}: {type(e).__name__}")
+cutoff = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(days=4)).strftime("%Y-%m-%dT%H:%M:%SZ")
+items = [x for x in items if x["time"] and x["time"] >= cutoff]  # fresh news only; some feeds carry years-old items
 seen, uniq = set(), []
 for x in sorted(items, key=lambda x: x["time"] or "", reverse=True):
     k = re.sub(r"\W+", "", x["title"].lower())[:80]
