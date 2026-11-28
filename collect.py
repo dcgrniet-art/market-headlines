@@ -3,13 +3,20 @@ Runs in a GitHub Action (no Claude usage). Headlines, source, link and time only
 import json, re, sys, time, urllib.request, email.utils, html, datetime
 import xml.etree.ElementTree as ET
 
-FEEDS = [  # markets-only feeds
-    ("CNBC Markets", "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=15839069"),
-    ("CNBC Economy", "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=20910258"),
-    ("CNBC Finance", "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"),
+FEEDS = [  # markets-only feeds; any that fail are skipped and listed in "errors"
+    ("Bloomberg", "https://feeds.bloomberg.com/markets/news.rss"),
+    ("WSJ", "https://feeds.a.dj.com/rss/RSSMarketsMain.xml"),
+    ("Financial Times", "https://www.ft.com/markets?format=rss"),
+    ("CNBC", "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=15839069"),
+    ("CNBC", "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=20910258"),
+    ("Seeking Alpha", "https://seekingalpha.com/market_currents.xml"),
+    ("Investing.com", "https://www.investing.com/rss/news_25.rss"),
+    ("Business Insider", "https://markets.businessinsider.com/rss/news"),
+    ("The Economist", "https://www.economist.com/finance-and-economics/rss.xml"),
     ("Federal Reserve", "https://www.federalreserve.gov/feeds/press_all.xml"),
     ("SEC", "https://www.sec.gov/news/pressreleases.rss"),
 ]
+PER_SOURCE = 8  # cap per outlet so no single source floods the list
 UA = "fifi-dashboard-news/1.0 (headline collector)"
 
 def parse_time(s):
@@ -53,6 +60,10 @@ for x in sorted(items, key=lambda x: x["time"] or "", reverse=True):
     k = re.sub(r"\W+", "", x["title"].lower())[:80]
     if k in seen: continue
     seen.add(k); uniq.append(x)
+by = {}
+for x in uniq:
+    if len(by.setdefault(x["source"], [])) < PER_SOURCE: by[x["source"]].append(x)
+uniq = sorted([x for v in by.values() for x in v], key=lambda x: x["time"] or "", reverse=True)
 doc = {"updated": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "items": uniq[:60], "errors": errors}
 json.dump(doc, open(sys.argv[1] if len(sys.argv) > 1 else "latest.json", "w"), indent=1)
 print(len(uniq), "headlines;", "errors:", errors)
