@@ -1,2 +1,3 @@
 # market-headlines
-PUBLIC NEWS FO FI FI
+
+Free public market headlines from public RSS feeds (CNBC, MarketWatch Market Pulse, Federal Reserve, SEC), refreshed every 15 minutes on weekdays by a GitHub Action. `latest.json` holds the title, source, link and time of each headline. Headlines and links belong to their publishers.

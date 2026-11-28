@@ -1,0 +1,32 @@
+# Collects free public market headlines every 15 minutes on weekdays (hourly otherwise) into the
+# `latest.json` on main. No Claude usage: it runs on GitHub's free Actions minutes.
+# Public market headlines only; nothing private lives in this repo.
+name: headlines
+on:
+  schedule:
+    - cron: "7,22,37,52 11-23 * * 1-5"
+    - cron: "17 * * * 0,6"
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: headlines
+  cancel-in-progress: true
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Collect headlines
+        run: python collect.py latest.json
+      - name: Save
+        run: |
+          git config user.name "headlines-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add latest.json
+          git diff --cached --quiet || git commit -q -m "headlines $(date -u +%FT%TZ)"
+          git push -q
