@@ -3,11 +3,10 @@ Runs in a GitHub Action (no Claude usage). Headlines, source, link and time only
 import json, re, sys, time, urllib.request, email.utils, html, datetime
 import xml.etree.ElementTree as ET
 
-FEEDS = [
-    ("CNBC", "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114"),
+FEEDS = [  # markets-only feeds
     ("CNBC Markets", "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=15839069"),
-    ("MarketWatch", "https://feeds.content.dowjones.io/public/rss/mw_topstories"),
-    ("Yahoo Finance", "https://finance.yahoo.com/news/rssindex"),
+    ("CNBC Economy", "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=20910258"),
+    ("CNBC Finance", "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"),
     ("Federal Reserve", "https://www.federalreserve.gov/feeds/press_all.xml"),
     ("SEC", "https://www.sec.gov/news/pressreleases.rss"),
 ]
