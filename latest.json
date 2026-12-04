@@ -1,155 +1,287 @@
 {
- "updated": "2026-12-04T08:19:43Z",
+ "updated": "2026-12-04T19:41:18Z",
  "items": [
   {
-   "title": "Wall Street set to open lower after new AI fears spook investors",
+   "title": "Nvidia stock tumbles as new AI concerns spook investors",
    "source": "Financial Times",
    "link": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
-   "time": "2026-12-04T08:18:53Z"
+   "time": "2026-12-04T19:39:28Z"
   },
   {
-   "title": "European shares slip on tech weakness, but set for weekly gain",
-   "source": "Investing.com",
-   "link": "https://www.investing.com/news/stock-market-news/european-shares-slip-on-tech-weakness-but-set-for-weekly-gain-5066405",
-   "time": "2026-12-04T08:12:35Z"
-  },
-  {
-   "title": "Fear AI could break encryption sends investors chasing quantum-safe assets",
-   "source": "Investing.com",
-   "link": "https://www.investing.com/news/stock-market-news/fear-ai-could-break-encryption-sends-investors-chasing-quantumsafe-assets-5066152",
-   "time": "2026-12-04T08:12:24Z"
-  },
-  {
-   "title": "Avon Technologies unit wins $26.3M army contract for respiratory spare parts",
+   "title": "Walmart heiress is lined up to lead the Las Vegas NBA bid",
    "source": "Seeking Alpha",
-   "link": "https://seekingalpha.com/news/4679403-avon-technologies-unit-wins-263m-army-contract-for-respiratory-spare-parts?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "time": "2026-12-04T08:12:04Z"
+   "link": "https://seekingalpha.com/news/4679694-walmart-heiress-is-lined-up-to-lead-the-las-vegas-nba-bid?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "time": "2026-12-04T19:34:06Z"
   },
   {
-   "title": "European Stocks Fall as OpenAI Slowdown Hits Tech Sentiment",
+   "title": "Becton, Dickinson draws new Buy at BTIG on growth prospects",
+   "source": "Seeking Alpha",
+   "link": "https://seekingalpha.com/news/4679695-becton-dickinson-stock-draws-new-buy-btig?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "time": "2026-12-04T19:33:43Z"
+  },
+  {
+   "title": "Prairie Island Indian Community Sues Companies Behind PFAS",
+   "source": "Business Insider",
+   "link": "https://markets.businessinsider.com/news/stocks/prairie-island-indian-community-sues-companies-behind-pfas-1036826204",
+   "time": "2026-12-04T19:31:39Z"
+  },
+  {
+   "title": "The Liquidity Crunch Comes for the AI Trade",
    "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-04/european-stocks-fall-as-openai-slowdown-hits-tech-sentiment",
-   "time": "2026-12-04T08:11:02Z"
+   "link": "https://www.bloomberg.com/news/newsletters/2026-12-04/the-liquidity-crunch-comes-for-the-ai-trade",
+   "time": "2026-12-04T19:30:01Z"
   },
   {
-   "title": "Berenberg downgrades Sanofi to Hold as Insmed deal poses near-term execution risks",
+   "title": "Carl Icahn's stock tumbles nearly 20% on report creditors seeking action",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/04/carl-icahns-stock-tumbles-on-credit-report.html",
+   "time": "2026-12-04T19:28:52Z"
+  },
+  {
+   "title": "Canadian Solar gets FTC approval for asset sales to Enel",
+   "source": "Seeking Alpha",
+   "link": "https://seekingalpha.com/news/4679692-canadian-solar-gets-ftc-approval-for-asset-sales-to-enel?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "time": "2026-12-04T19:28:10Z"
+  },
+  {
+   "title": "Nvidia shares slide as Semafor reports company expected to delay 10-Q filing",
    "source": "Investing.com",
-   "link": "https://www.investing.com/news/stock-market-news/berenberg-downgrades-sanofi-to-hold-as-insmed-deal-poses-nearterm-execution-risks-5066404",
-   "time": "2026-12-04T08:10:56Z"
+   "link": "https://www.investing.com/news/stock-market-news/nvidia-shares-slide-as-semafor-reports-company-expected-to-delay-10q-filing-5067502",
+   "time": "2026-12-04T19:24:35Z"
   },
   {
-   "title": "European shares slip as AI doubts and Nvidia grilling snap six-day streak",
+   "title": "Previously Unknown Babe Ruth Game-Worn Yankees Cap Makes Auction Debut at Love of the Game Auctions",
+   "source": "Business Insider",
+   "link": "https://markets.businessinsider.com/news/stocks/previously-unknown-babe-ruth-game-worn-yankees-cap-makes-auction-debut-at-love-of-the-game-auctions-1036826203",
+   "time": "2026-12-04T19:22:49Z"
+  },
+  {
+   "title": "Kazakh billionaire charged with $4bn fraud by SEC",
+   "source": "Financial Times",
+   "link": "https://www.ft.com/content/cab52a5f-f4b6-431d-9450-b9fd81d86910?syn-25a6b1a6=1",
+   "time": "2026-12-04T19:22:10Z"
+  },
+  {
+   "title": "ROSEN, A TOP RANKED LAW FIRM, Encourages Cardinal Infrastructure Group Inc. Investors to Inquire About Securities Class Action Investigation - CDNL",
+   "source": "Business Insider",
+   "link": "https://markets.businessinsider.com/news/stocks/rosen-a-top-ranked-law-firm-encourages-cardinal-infrastructure-group-inc.-investors-to-inquire-about-securities-class-action-investigation-cdnl-1036826133",
+   "time": "2026-12-04T19:22:00Z"
+  },
+  {
+   "title": "New York Times shutting down APIs to protect unauthorized use of content",
+   "source": "Seeking Alpha",
+   "link": "https://seekingalpha.com/news/4679691-new-york-times-shutting-down-apis-to-protect-unauthorized-use-of-content?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "time": "2026-12-04T19:21:00Z"
+  },
+  {
+   "title": "Estimated Annual Reinvested Capital Gains Distributions for ETFs",
+   "source": "Business Insider",
+   "link": "https://markets.businessinsider.com/news/stocks/estimated-annual-reinvested-capital-gains-distributions-for-etfs-1036826130",
+   "time": "2026-12-04T19:19:34Z"
+  },
+  {
+   "title": "Strategy, Coinbase raised to Neutral from Sell at Monness, Crespi, Hardt",
+   "source": "Seeking Alpha",
+   "link": "https://seekingalpha.com/news/4679693-strategy-coinbase-raised-to-neutral-from-sell-at-monness-crespi-hardt?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "time": "2026-12-04T19:19:31Z"
+  },
+  {
+   "title": "Statistiques de n\u00e9gociation consolid\u00e9es du Groupe TMX pour novembre 2026",
+   "source": "Business Insider",
+   "link": "https://markets.businessinsider.com/news/stocks/statistiques-de-ngociation-consolides-du-groupe-tmx-pour-novembre-2026-1036826134",
+   "time": "2026-12-04T19:19:00Z"
+  },
+  {
+   "title": "TMX Group Consolidated Trading Statistics - November 2026",
+   "source": "Business Insider",
+   "link": "https://markets.businessinsider.com/news/stocks/tmx-group-consolidated-trading-statistics-november-2026-1036826135",
+   "time": "2026-12-04T19:18:00Z"
+  },
+  {
+   "title": "OpenAI shifts focus to revenue after shortfall rattles AI stocks",
    "source": "Investing.com",
-   "link": "https://www.investing.com/news/stock-market-news/european-shares-slip-as-ai-doubts-and-nvidia-grilling-snap-sixday-streak-5066398",
-   "time": "2026-12-04T08:10:44Z"
+   "link": "https://www.investing.com/news/stock-market-news/openai-shifts-focus-to-revenue-after-shortfall-rattles-ai-stocks-5067882",
+   "time": "2026-12-04T19:16:01Z"
   },
   {
-   "title": "FTSE 100 today: Stocks edge up on defensives as U.S. payrolls loom",
+   "title": "After Federal Peptide Policy Update, NAD+ Raises Different Questions for Telehealth Patients",
+   "source": "Business Insider",
+   "link": "https://markets.businessinsider.com/news/stocks/after-federal-peptide-policy-update-nad-raises-different-questions-for-telehealth-patients-1036826132",
+   "time": "2026-12-04T19:15:00Z"
+  },
+  {
+   "title": "Bunge Plans to Exit Sugar Trading After Prolonged Market Slump",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-04/bunge-plans-to-exit-sugar-trading-after-prolonged-market-slump",
+   "time": "2026-12-04T19:14:02Z"
+  },
+  {
+   "title": "Goldman says buy these 6 AI stocks with the data-center boom nowhere close to peaking",
+   "source": "Business Insider",
+   "link": "https://www.businessinsider.com/goldman-sachs-ai-stocks-to-buy-nvda-mu-adi-2026-12",
+   "time": "2026-12-04T19:08:00Z"
+  },
+  {
+   "title": "New US chip curbs prompt tighter bank scrutiny of Asia AI data centre financing",
    "source": "Investing.com",
-   "link": "https://www.investing.com/news/stock-market-news/ftse-100-today-stocks-edge-up-on-defensives-as-payrolls-loom-5066403",
-   "time": "2026-12-04T08:10:42Z"
+   "link": "https://www.investing.com/news/stock-market-news/new-us-chip-curbs-prompt-tighter-bank-scrutiny-of-asia-ai-data-centre-financing-5066493",
+   "time": "2026-12-04T19:06:24Z"
   },
   {
-   "title": "Anthropic to join Nasdaq 100 in December",
+   "title": "Oracle, Avago among market cap stock movers on Friday",
+   "source": "Investing.com",
+   "link": "https://www.investing.com/news/stock-market-news/oracle-avago-among-market-cap-stock-movers-on-friday-93CH-5067874",
+   "time": "2026-12-04T19:01:53Z"
+  },
+  {
+   "title": "3-Year note auction and consumer credit data due Monday",
+   "source": "Investing.com",
+   "link": "https://www.investing.com/news/stock-market-news/3year-note-auction-and-consumer-credit-data-due-monday-93CH-5067873",
+   "time": "2026-12-04T19:00:36Z"
+  },
+  {
+   "title": "Toll Brothers, Oil-Dri Corp, and more set to report earnings Friday",
+   "source": "Investing.com",
+   "link": "https://www.investing.com/news/stock-market-news/toll-brothers-oildri-corp-and-more-set-to-report-earnings-friday-93CH-5067872",
+   "time": "2026-12-04T19:00:29Z"
+  },
+  {
+   "title": "Trump to break ground on TSMC Arizona expansion at heart of US chipmaking push",
+   "source": "Investing.com",
+   "link": "https://www.investing.com/news/stock-market-news/trump-to-break-ground-on-tsmc-arizona-expansion-at-heart-of-us-chipmaking-push-5066896",
+   "time": "2026-12-04T19:00:20Z"
+  },
+  {
+   "title": "Investing.com\u2019s stocks of the week",
+   "source": "Investing.com",
+   "link": "https://www.investing.com/news/stock-market-news/investingcoms-stocks-of-the-week-5067868",
+   "time": "2026-12-04T18:59:10Z"
+  },
+  {
+   "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
+   "time": "2026-12-04T18:58:12Z"
+  },
+  {
+   "title": "Odds jump on another Jensen Huang exit after Senate grilling",
+   "source": "Seeking Alpha",
+   "link": "https://seekingalpha.com/news/4679690-odds-jump-on-another-jensen-huang-exit-after-senate-grilling?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "time": "2026-12-04T18:38:59Z"
+  },
+  {
+   "title": "Optimus Gen 3, AI labs, and NASA star at the Humanoids Summit",
+   "source": "Seeking Alpha",
+   "link": "https://seekingalpha.com/news/4679682-optimus-gen-3-ai-labs-and-nasa-star-at-the-humanoids-summit?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "time": "2026-12-04T18:33:49Z"
+  },
+  {
+   "title": "Junk bond yields top 18% as CCC stress grows. What it means for fund investors",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/04/junk-bond-ccc-yields-bond-funds.html",
+   "time": "2026-12-04T18:25:37Z"
+  },
+  {
+   "title": "Crypto executives see \u2018existential\u2019 risk for bitcoin amid encryption threat",
+   "source": "Financial Times",
+   "link": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1",
+   "time": "2026-12-04T18:11:59Z"
+  },
+  {
+   "title": "Nvidia, Micron and Broadcom are driving S&P 500 profits. What could go wrong?",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/04/nvidia-broadcom-micron-profit-growth.html",
+   "time": "2026-12-04T18:08:27Z"
+  },
+  {
+   "title": "Bitcoin Drops Below $50,000 on AI-Driven Encryption Fears",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears",
+   "time": "2026-12-04T18:03:45Z"
+  },
+  {
+   "title": "McDonald's stock could be on the verge of a major turnaround",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/04/mcdonalds-stock-could-be-on-the-verge-of-a-major-turnaround.html",
+   "time": "2026-12-04T18:00:20Z"
+  },
+  {
+   "title": "Little dollar threats, everywhere",
+   "source": "Financial Times",
+   "link": "https://www.ft.com/content/d2306392-30dc-44fa-bdcf-1968484b0249",
+   "time": "2026-12-04T18:00:11Z"
+  },
+  {
+   "title": "World Economic Forum Offers ECB\u2019s Lagarde Role of Chair",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-04/world-economic-forum-offers-ecb-s-lagarde-role-of-chair",
+   "time": "2026-12-04T17:49:09Z"
+  },
+  {
+   "title": "Lamborghini CEO: Why We\u2019re Staying in Italy",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-04/lamborghini-ceo-why-we-re-staying-in-italy-video",
+   "time": "2026-12-04T17:46:24Z"
+  },
+  {
+   "title": "OpenAI and Nvidia Add to AI Worries Ahead of Negative Payrolls Print",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-04/bloomberg-surveillance-12-4-2026-video",
+   "time": "2026-12-04T17:30:54Z"
+  },
+  {
+   "title": "Middle East Oil Recovery Suffers Setback From Attacks on Tankers",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-04/middle-east-oil-recovery-suffers-setback-from-attacks-on-tankers",
+   "time": "2026-12-04T16:45:48Z"
+  },
+  {
+   "title": "CoreWeave Shows Markets Open for Chip Debt Deals, If Not Itself",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-04/coreweave-shows-markets-open-for-chip-debt-deals-if-not-itself",
+   "time": "2026-12-04T16:34:01Z"
+  },
+  {
+   "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+   "time": "2026-12-04T15:52:20Z"
+  },
+  {
+   "title": "Caterpillar shares have been cut in half. Jefferies says buy the dip",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/04/caterpillar-shares-have-been-cut-in-half-jefferies-says-buy-the-dip.html",
+   "time": "2026-12-04T15:19:43Z"
+  },
+  {
+   "title": "World economy\u2019s \u2018buffers wearing thin\u2019 as OECD warns AI sell-off could hamper global growth",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
+   "time": "2026-12-04T13:57:27Z"
+  },
+  {
+   "title": "SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications",
+   "source": "SEC",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications",
+   "time": "2026-12-04T13:55:00Z"
+  },
+  {
+   "title": "How I defeated Lord Vol-demort in November",
+   "source": "Financial Times",
+   "link": "https://www.ft.com/content/13385607-f507-4ccb-b8dc-66bb5190fd19?syn-25a6b1a6=1",
+   "time": "2026-12-04T12:00:03Z"
+  },
+  {
+   "title": "SEC Charges Freedom Holding Corp. and CEO Timur Turlov with Fraud",
+   "source": "SEC",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud",
+   "time": "2026-12-04T11:47:02Z"
+  },
+  {
+   "title": "Anthropic to join Nasdaq 100 on December 21",
    "source": "Financial Times",
    "link": "https://www.ft.com/content/70191d93-55a9-415c-98a0-b0791749739d",
    "time": "2026-12-04T08:03:12Z"
-  },
-  {
-   "title": "Woolworths says 14 million Australian customers\u2019 data exposed in cyber breach",
-   "source": "Investing.com",
-   "link": "https://www.investing.com/news/stock-market-news/woolworths-says-cyber-incident-exposed-database-of-14-million-member-records-5066089",
-   "time": "2026-12-04T08:00:26Z"
-  },
-  {
-   "title": "Nasdaq futures sink 2.5% as OpenAI revenue concerns weigh on AI trade",
-   "source": "Seeking Alpha",
-   "link": "https://seekingalpha.com/news/4679427-nasdaq-futures-sink-25-as-openai-revenue-concerns-weigh-on-ai-trade?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "time": "2026-12-04T07:59:45Z"
-  },
-  {
-   "title": "UK Pound Below $1.30 Points to Unusually Weak December",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/newsletters/2026-12-04/uk-pound-below-1-30-points-to-unusually-weak-december",
-   "time": "2026-12-04T07:56:30Z"
-  },
-  {
-   "title": "Singaravelu: Nvidia\u2019s Governance Overshadow Fundamentals",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-04/singaravelu-nvidia-s-governance-overshadow-fundamentals-video",
-   "time": "2026-12-04T07:49:33Z"
-  },
-  {
-   "title": "Huang\u2019s Knowledge of Chip Diversion Concerning",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-04/huang-s-knowledge-of-chip-diversion-concerning-video",
-   "time": "2026-12-04T07:47:56Z"
-  },
-  {
-   "title": "UK Eyes Wind Power Trading Curbs to Tame Soaring Grid Costs",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-04/uk-eyes-wind-power-trading-curbs-to-tame-soaring-grid-costs",
-   "time": "2026-12-04T07:38:12Z"
-  },
-  {
-   "title": "UiPath expects Q4 revenue of $502M-$507M amid $13M incremental FX headwind",
-   "source": "Seeking Alpha",
-   "link": "https://seekingalpha.com/news/4679428-uipath-expects-q4-revenue-of-502m-507m-amid-13m-incremental-fx-headwind?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "time": "2026-12-04T07:32:34Z"
-  },
-  {
-   "title": "Kioxia files draft registration to list shares in US",
-   "source": "Investing.com",
-   "link": "https://www.investing.com/news/stock-market-news/kioxia-files-draft-registration-to-list-shares-in-us-5066338",
-   "time": "2026-12-04T07:30:21Z"
-  },
-  {
-   "title": "SEALSQ advances $145M proposed acquisition of QuintessenceLabs",
-   "source": "Seeking Alpha",
-   "link": "https://seekingalpha.com/news/4679426-sealsq-advances-145m-proposed-acquisition-of-quintessencelabs?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "time": "2026-12-04T07:25:47Z"
-  },
-  {
-   "title": "Lockheed Martin awarded $10.5M F-35 sustainment contract modification",
-   "source": "Seeking Alpha",
-   "link": "https://seekingalpha.com/news/4679404-lockheed-martin-awarded-105m-f-35-sustainment-contract-modification?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "time": "2026-12-04T07:22:48Z"
-  },
-  {
-   "title": "AIB Group names Donal Quaid as new CFO",
-   "source": "Investing.com",
-   "link": "https://www.investing.com/news/stock-market-news/aib-group-names-donal-quaid-as-new-cfo-93CH-5066327",
-   "time": "2026-12-04T07:19:22Z"
-  },
-  {
-   "title": "Japan\u2019s $2 Trillion GPIF Debates Plan to Open Foreign Offices",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-04/japan-s-2-trillion-gpif-debates-plan-to-open-foreign-offices",
-   "time": "2026-12-04T07:18:57Z"
-  },
-  {
-   "title": "Lockheed Martin wins $31.1M Navy order for submarine imaging systems",
-   "source": "Seeking Alpha",
-   "link": "https://seekingalpha.com/news/4679405-lockheed-martin-wins-311m-navy-order-for-submarine-imaging-systems?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "time": "2026-12-04T07:18:02Z"
-  },
-  {
-   "title": "US Job Market Is in Rude Health, LBBW's Kraemer Says",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-04/us-job-market-is-in-rude-health-lbbw-s-kraemer-says-video",
-   "time": "2026-12-04T07:17:45Z"
-  },
-  {
-   "title": "Europe\u2019s Autos Stocks Near Turning Point After \u20ac220 Billion Rout",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-04/investors-see-bottom-for-european-autos-after-rout-taking-stock",
-   "time": "2026-12-04T07:16:16Z"
-  },
-  {
-   "title": "United Microelectronics posts 17.5% November revenue growth",
-   "source": "Seeking Alpha",
-   "link": "https://seekingalpha.com/news/4679425-united-microelectronics-posts-17_5-percent-november-revenue-growth?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "time": "2026-12-04T06:56:43Z"
   },
   {
    "title": "Indonesia and MSCI",
@@ -158,130 +290,10 @@
    "time": "2026-12-04T06:30:03Z"
   },
   {
-   "title": "India\u2019s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
-   "time": "2026-12-04T06:03:37Z"
-  },
-  {
-   "title": "Crypto executives see \u2018existential\u2019 risk for bitcoin amid encryption threat",
-   "source": "Financial Times",
-   "link": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1",
-   "time": "2026-12-04T05:00:23Z"
-  },
-  {
    "title": "Gold Fields goes against the commodity M&A rule book",
    "source": "Financial Times",
    "link": "https://www.ft.com/content/9ddc4b05-6764-4531-ad43-59b526780e92?syn-25a6b1a6=1",
    "time": "2026-12-04T05:00:13Z"
-  },
-  {
-   "title": "Gold has taken a turn for the weird",
-   "source": "Financial Times",
-   "link": "https://www.ft.com/content/35452605-d1f0-4e60-893a-374b4399c4b7?syn-25a6b1a6=1",
-   "time": "2026-12-04T05:00:13Z"
-  },
-  {
-   "title": "Anthropic data centre partner looks to raise $5bn in first post-IPO deal",
-   "source": "Financial Times",
-   "link": "https://www.ft.com/content/e72636f9-7cc4-483f-b280-7244627dbb56?syn-25a6b1a6=1",
-   "time": "2026-12-04T04:00:32Z"
-  },
-  {
-   "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
-   "time": "2026-12-03T22:50:01Z"
-  },
-  {
-   "title": "The big November jobs report will be released Friday. Here's what to expect",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
-   "time": "2026-12-03T21:28:10Z"
-  },
-  {
-   "title": "New Study in the Journal of the American College of Radiology Validates Real-World Impact of DeepHealth\u00e2\u0080\u0099s Automated Analysis and Reporting in Thyroid Ultrasound",
-   "source": "Business Insider",
-   "link": "https://markets.businessinsider.com/news/stocks/new-study-in-the-journal-of-the-american-college-of-radiology-validates-real-world-impact-of-deephealth-s-automated-analysis-and-reporting-in-thyroid-ultrasound-1036822977",
-   "time": "2026-12-03T21:05:00Z"
-  },
-  {
-   "title": "Wealthfront Reports Fiscal Third Quarter 2027 Results",
-   "source": "Business Insider",
-   "link": "https://markets.businessinsider.com/news/stocks/wealthfront-reports-fiscal-third-quarter-2027-results-1036822979",
-   "time": "2026-12-03T21:05:00Z"
-  },
-  {
-   "title": "ServiceTitan Announces Fiscal Third Quarter Financial Results",
-   "source": "Business Insider",
-   "link": "https://markets.businessinsider.com/news/stocks/servicetitan-announces-fiscal-third-quarter-financial-results-1036822967",
-   "time": "2026-12-03T21:05:00Z"
-  },
-  {
-   "title": "Navigator Gas Announces Signing of $122 Million Senior Secured Term Loan",
-   "source": "Business Insider",
-   "link": "https://markets.businessinsider.com/news/stocks/navigator-gas-announces-signing-of-122-million-senior-secured-term-loan-1036822971",
-   "time": "2026-12-03T21:05:00Z"
-  },
-  {
-   "title": "Concrete Pumping Holdings Declares Quarterly Dividend of $0.13 Per Share",
-   "source": "Business Insider",
-   "link": "https://markets.businessinsider.com/news/stocks/concrete-pumping-holdings-declares-quarterly-dividend-of-0-13-per-share-1036822972",
-   "time": "2026-12-03T21:05:00Z"
-  },
-  {
-   "title": "Zumiez Inc. Announces Fiscal 2026 Third Quarter Results",
-   "source": "Business Insider",
-   "link": "https://markets.businessinsider.com/news/stocks/zumiez-inc-announces-fiscal-2026-third-quarter-results-1036822978",
-   "time": "2026-12-03T21:05:00Z"
-  },
-  {
-   "title": "Tango Therapeutics Appoints David Chang, M.D., Ph.D. to Board of Directors",
-   "source": "Business Insider",
-   "link": "https://markets.businessinsider.com/news/stocks/tango-therapeutics-appoints-david-chang-m-d-ph-d-to-board-of-directors-1036822975",
-   "time": "2026-12-03T21:05:00Z"
-  },
-  {
-   "title": "T3 Defense and Polar Power Sign Strategic Memorandum of Understanding to Jointly Pursue Defense Contracts in the U.S., Israel and Allied Markets",
-   "source": "Business Insider",
-   "link": "https://markets.businessinsider.com/news/stocks/t3-defense-and-polar-power-sign-strategic-memorandum-of-understanding-to-jointly-pursue-defense-contracts-in-the-u-s-israel-and-allied-markets-1036822983",
-   "time": "2026-12-03T21:05:00Z"
-  },
-  {
-   "title": "Warren Buffett: Great guy or PR genius?",
-   "source": "Financial Times",
-   "link": "https://www.ft.com/content/0d49efac-756e-455a-a6cc-fa7eaa71932f?syn-25a6b1a6=1",
-   "time": "2026-12-03T21:00:00Z"
-  },
-  {
-   "title": "Regulator wants to rein in prediction markets' incentive programs, marketing practices",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/03/cftc-prediction-markets-incentives-marketing.html",
-   "time": "2026-12-03T19:08:31Z"
-  },
-  {
-   "title": "IBM shares are up on the encryption fears. Why Big Blue could be a winner here",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/03/ibm-shares-are-up-on-the-encryption-fears-why-big-blue-could-be-a-winner-here.html",
-   "time": "2026-12-03T18:06:39Z"
-  },
-  {
-   "title": "This renewable energy stock just got an assist from Elon Musk. Here\u2019s what the charts say",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/03/this-renewable-energy-stock-just-got-an-assist-from-elon-musk-heres-what-the-charts-say.html",
-   "time": "2026-12-03T18:01:29Z"
-  },
-  {
-   "title": "Josh Brown breaks down what makes Berkshire Hathaway one of the Best Stocks in the Market",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/03/berkshire-hathaway-stock-outlook.html",
-   "time": "2026-12-03T16:13:23Z"
-  },
-  {
-   "title": "Citi sets 2027 S&P 500 target at 8,300. Here\u2019s why",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/03/citigroup-sp-500-2027-target.html",
-   "time": "2026-12-03T14:50:08Z"
   },
   {
    "title": "Is AI to blame for the graduate recession?",
@@ -336,12 +348,6 @@
    "source": "The Economist",
    "link": "https://www.economist.com/finance-and-economics/2026/12/01/youngsters-are-ai-proofing-their-future-careers",
    "time": "2026-12-01T19:47:54Z"
-  },
-  {
-   "title": "Meat is getting more expensive\u2014except pork",
-   "source": "The Economist",
-   "link": "https://www.economist.com/finance-and-economics/2026/11/30/meat-is-getting-more-expensive-except-pork",
-   "time": "2026-11-30T19:14:44Z"
   }
  ],
  "errors": []
