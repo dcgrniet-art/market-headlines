@@ -1,77 +1,149 @@
 {
- "updated": "2026-12-06T17:12:39Z",
+ "updated": "2026-12-06T23:24:46Z",
  "items": [
   {
-   "title": "Riyadh\u2019s Faisaliah Tower struck by drone in Houthi attack",
+   "title": "Lawmakers press Lutnick on Nvidia Exports, weigh tighter chip controls",
+   "source": "Seeking Alpha",
+   "link": "https://seekingalpha.com/news/4679808-lawmakers-press-lutnick-on-nvidia-exports-weigh-tighter-chip-controls?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "time": "2026-12-06T23:21:55Z"
+  },
+  {
+   "title": "EV Tax Hike in Thailand Spurs Rush to Buy Before Prices Rise",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-06/ev-tax-hike-in-thailand-spurs-rush-to-buy-before-prices-rise",
+   "time": "2026-12-06T23:07:48Z"
+  },
+  {
+   "title": "Latest Oil Market News and Analysis for Dec. 7",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-06/latest-oil-market-news-and-analysis-for-dec-7",
+   "time": "2026-12-06T23:03:02Z"
+  },
+  {
+   "title": "Hedge Funds Turn Bearish on Aussie for First Time Since 2025",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-06/hedge-funds-turn-bearish-on-aussie-for-first-time-since-2025",
+   "time": "2026-12-06T23:02:29Z"
+  },
+  {
+   "title": "Here are the major earnings before the open Monday",
+   "source": "Seeking Alpha",
+   "link": "https://seekingalpha.com/news/4679780-here-are-the-major-earnings-before-the-open-monday?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "time": "2026-12-06T23:00:29Z"
+  },
+  {
+   "title": "New US chip curbs prompt tighter bank scrutiny of Asia AI data centre financing",
+   "source": "Investing.com",
+   "link": "https://www.investing.com/news/stock-market-news/new-us-chip-curbs-prompt-tighter-bank-scrutiny-of-asia-ai-data-centre-financing-5069782",
+   "time": "2026-12-06T23:00:22Z"
+  },
+  {
+   "title": "Wall Street\u2019s New Trading Day Begins Monday Morning in Asia",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-06/wall-street-s-new-trading-day-begins-monday-morning-in-asia",
+   "time": "2026-12-06T23:00:00Z"
+  },
+  {
+   "title": "Offshore Yuan Traders Boost Hedges as Rally Faces Reversal Risk",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-06/offshore-yuan-traders-boost-hedges-as-rally-faces-reversal-risk",
+   "time": "2026-12-06T23:00:00Z"
+  },
+  {
+   "title": "Warburg Pincus Drops Out of Ingenia Takeover as AVID Bid Remains",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-06/warburg-pincus-drops-out-of-ingenia-takeover-as-avid-bid-remains",
+   "time": "2026-12-06T22:46:08Z"
+  },
+  {
+   "title": "Verastem reports tumor responses in early lung cancer trial",
+   "source": "Seeking Alpha",
+   "link": "https://seekingalpha.com/news/4679805-verastem-reports-tumor-responses-in-early-lung-cancer-trial?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "time": "2026-12-06T22:38:47Z"
+  },
+  {
+   "title": "US lawmakers question Lutnick\u2019s oversight amid Nvidia scandal",
+   "source": "Investing.com",
+   "link": "https://www.investing.com/news/stock-market-news/us-lawmakers-question-lutnicks-oversight-amid-nvidia-scandal-5069771",
+   "time": "2026-12-06T22:30:25Z"
+  },
+  {
+   "title": "Dr. Reddy\u2019s wins FDA approval for two denosumab biosimilars",
+   "source": "Seeking Alpha",
+   "link": "https://seekingalpha.com/news/4679807-dr-reddy-s-wins-fda-approval-for-two-denosumab-biosimilars?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "time": "2026-12-06T22:20:48Z"
+  },
+  {
+   "title": "Infleqtion wins $18M U.K. contract to develop quantum compute",
+   "source": "Seeking Alpha",
+   "link": "https://seekingalpha.com/news/4679806-infleqtion-wins-18m-u-k-contract-to-develop-quantum-compute?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "time": "2026-12-06T22:13:57Z"
+  },
+  {
+   "title": "Asia Stocks May Track US Peers Lower on AI Worries: Markets Wrap",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-06/asia-stocks-may-track-us-peers-lower-on-ai-worries-markets-wrap",
+   "time": "2026-12-06T22:12:43Z"
+  },
+  {
+   "title": "SA Asks: Is Salesforce a buy, sell or hold right now?",
+   "source": "Seeking Alpha",
+   "link": "https://seekingalpha.com/news/4679803-sa-asks-is-salesforce-a-buy-sell-or-hold-right-now?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "time": "2026-12-06T21:49:28Z"
+  },
+  {
+   "title": "Agenus reports early trial results for cancer drug combination",
+   "source": "Seeking Alpha",
+   "link": "https://seekingalpha.com/news/4679804-agenus-reports-early-trial-results-for-cancer-drug-combination?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "time": "2026-12-06T21:36:53Z"
+  },
+  {
+   "title": "Israel\u2019s Eisenkot announces new government, set to unseat Netanyahu",
+   "source": "Investing.com",
+   "link": "https://www.investing.com/news/stock-market-news/israels-eisenkot-faces-deadline-in-bid-to-end-netanyahu-era-5069441",
+   "time": "2026-12-06T21:06:19Z"
+  },
+  {
+   "title": "Riyadh\u2019s iconic Faisaliah Tower struck by drone in Houthi attack",
    "source": "Investing.com",
    "link": "https://www.investing.com/news/stock-market-news/riyadhs-faisaliah-tower-struck-by-drone-in-houthi-attack-5069681",
-   "time": "2026-12-06T16:54:04Z"
+   "time": "2026-12-06T20:36:18Z"
   },
   {
-   "title": "Howard Marks: Buffett\u2019s lasting lesson for investors is the discipline to wait",
-   "source": "Seeking Alpha",
-   "link": "https://seekingalpha.com/news/4679793-howard-marks-buffett-s-lasting-lesson-for-investors-is-the-discipline-to-wait?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "time": "2026-12-06T16:54:00Z"
-  },
-  {
-   "title": "Huge car bomb was used in Pakistan gold mine attack, regional minister says",
+   "title": "Round-the-clock trading looms, bringing headaches and opportunities",
    "source": "Investing.com",
-   "link": "https://www.investing.com/news/stock-market-news/huge-car-bomb-was-used-in-pakistangold-mine-attack-regional-minister-says-5069626",
-   "time": "2026-12-06T16:42:20Z"
+   "link": "https://www.investing.com/news/stock-market-news/roundtheclock-trading-looms-bringing-headaches-and-opportunities-5069738",
+   "time": "2026-12-06T20:18:20Z"
   },
   {
-   "title": "Nvidia needs to file 10-Q fast to get the stock out of the penalty box - Dan Ives",
-   "source": "Seeking Alpha",
-   "link": "https://seekingalpha.com/news/4679792-nvidia-needs-to-file-10-q-fast-to-get-the-stock-out-of-the-penalty-box-dan-ives?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "time": "2026-12-06T16:38:30Z"
+   "title": "Exclusive-US NSA weighing restrictions on AI-powered cryptography work",
+   "source": "Investing.com",
+   "link": "https://www.investing.com/news/stock-market-news/exclusiveus-nsa-weighing-restrictions-on-aipowered-cryptography-work-5069735",
+   "time": "2026-12-06T20:12:21Z"
   },
   {
-   "title": "DOJ says it doesn't have any evidence of Nvidia crimes as chip export scrutiny grows",
-   "source": "Seeking Alpha",
-   "link": "https://seekingalpha.com/news/4679790-doj-says-it-doesnt-have-any-evidence-of-nvidia-crimes-as-chip-export-scrutiny-grows?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "time": "2026-12-06T16:29:34Z"
+   "title": "Could Tesla\u2019s robotaxis become a multibillion-dollar cash machine?",
+   "source": "Investing.com",
+   "link": "https://www.investing.com/news/stock-market-news/could-teslas-robotaxis-become-a-multibilliondollar-cash-machine-5069729",
+   "time": "2026-12-06T20:06:38Z"
   },
   {
-   "title": "Trump calls for a 'giant' Fed rate cut this week",
-   "source": "Seeking Alpha",
-   "link": "https://seekingalpha.com/news/4679791-trump-calls-for-a-giant-fed-rate-cut-this-week?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "time": "2026-12-06T16:29:14Z"
-  },
-  {
-   "title": "The Clorox Company is the top gainer among consumer staples in November; Philip Morris is biggest drag",
-   "source": "Seeking Alpha",
-   "link": "https://seekingalpha.com/news/4679754-the-clorox-company-is-the-top-gainer-among-consumer-stables-in-november-philip-morris-is-biggest-drag?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "time": "2026-12-06T16:05:45Z"
-  },
-  {
-   "title": "AI hiring boom rewards experience as entry-level opportunities shrink",
-   "source": "Seeking Alpha",
-   "link": "https://seekingalpha.com/news/4679789-ai-hiring-boom-rewards-experience-as-entry-level-opportunities-shrink?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "time": "2026-12-06T15:58:56Z"
-  },
-  {
-   "title": "Wall Street Moves to 23-Hour Trading",
+   "title": "Bond Traders Guessing Fed\u2019s Path in 2027 Are Casting a Wide Net",
    "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-06/wall-street-moves-to-23-hour-trading-video",
-   "time": "2026-12-06T15:49:15Z"
+   "link": "https://www.bloomberg.com/news/articles/2026-12-06/bond-traders-guessing-fed-s-path-in-2027-are-casting-a-wide-net",
+   "time": "2026-12-06T19:53:07Z"
   },
   {
-   "title": "Jefferies\u2019 Wood sees scope for year-end rally despite AI spending concerns",
-   "source": "Seeking Alpha",
-   "link": "https://seekingalpha.com/news/4679788-jefferies-wood-sees-scope-for-year-end-rally-despite-ai-spending-concerns?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "time": "2026-12-06T15:48:50Z"
+   "title": "Citi explains what fund managers are buying into year-end 2026",
+   "source": "Investing.com",
+   "link": "https://www.investing.com/news/stock-market-news/citi-explains-what-fund-managers-are-buying-into-yearend-2026-5069725",
+   "time": "2026-12-06T19:30:10Z"
   },
   {
-   "title": "Nvidia CEO Faces Bipartisan Scrutiny Over China",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-06/nvidia-ceo-faces-bipartisan-scrutiny-over-china-video",
-   "time": "2026-12-06T15:41:01Z"
-  },
-  {
-   "title": "Advent Calendars Have Become a Holiday Gold Mine",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-06/advent-calendars-have-become-a-holiday-gold-mine-video",
-   "time": "2026-12-06T15:22:50Z"
+   "title": "The stock market has become impossible to value",
+   "source": "The Economist",
+   "link": "https://www.economist.com/finance-and-economics/2026/12/06/the-stock-market-has-become-impossible-to-value",
+   "time": "2026-12-06T18:19:02Z"
   },
   {
    "title": "AI is changing the labor market \u2014 even if it\u2019s not killing jobs",
@@ -80,82 +152,16 @@
    "time": "2026-12-06T15:06:45Z"
   },
   {
-   "title": "The Secret to Ferrari\u2019s Future",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-06/opinion-the-secret-to-ferrari-s-future-video",
-   "time": "2026-12-06T15:02:20Z"
-  },
-  {
-   "title": "Hedge Funds Build Longer-Term Option Bets on Wider AI Turmoil",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-06/hedge-funds-build-longer-term-option-bets-on-wider-ai-turmoil",
-   "time": "2026-12-06T15:00:00Z"
-  },
-  {
-   "title": "AI Chatbots Steer Retail Investors to Vanguard\u2019s VTI, Other Index Funds",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-06/ai-chatbots-steer-retail-investors-to-vanguard-s-vti-other-index-funds",
-   "time": "2026-12-06T14:30:00Z"
-  },
-  {
-   "title": "Northrop Grumman CEO Says US Must Prepare for Multiple Conflicts",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-06/northrop-ceo-says-us-must-prepare-for-multiple-conflicts-video",
-   "time": "2026-12-06T14:29:37Z"
-  },
-  {
-   "title": "Weak Jobs Data Unlikely to Deter Fed Rate Hike",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-06/weak-jobs-data-unlikely-to-deter-fed-rate-hike-video",
-   "time": "2026-12-06T14:23:08Z"
-  },
-  {
-   "title": "Australian, South African nationals among eight killed in Pakistan\u2019s Barrick\u2019s gold mine attack",
-   "source": "Investing.com",
-   "link": "https://www.investing.com/news/stock-market-news/militants-take-hostages-at-barrick-mining-project-in-pakistan-5068269",
-   "time": "2026-12-06T12:48:20Z"
-  },
-  {
-   "title": "Saudi Arabia stocks lower at close of trade; Tadawul All Share down 0.33%",
-   "source": "Investing.com",
-   "link": "https://www.investing.com/news/stock-market-news/saudi-arabia-stocks-lower-at-close-of-trade-tadawul-all-share-down-033-5069620",
-   "time": "2026-12-06T12:45:03Z"
-  },
-  {
-   "title": "Authentic Brands Group lines up banks for $25-$30 bln New York IPO - Sky News",
-   "source": "Investing.com",
-   "link": "https://www.investing.com/news/stock-market-news/authentic-brands-group-lines-up-banks-for-2530-bln-new-york-ipo--sky-news-5069617",
-   "time": "2026-12-06T12:32:49Z"
-  },
-  {
    "title": "Will the Fed drop any hints about the path of interest rates in 2027?",
    "source": "Financial Times",
    "link": "https://www.ft.com/content/f5c76d49-0f4e-43fa-95c0-b2f60ec00ebd?syn-25a6b1a6=1",
    "time": "2026-12-06T12:00:07Z"
   },
   {
-   "title": "Authentic Brands lines up banks for New York IPO, Sky News reports",
-   "source": "Investing.com",
-   "link": "https://www.investing.com/news/stock-market-news/authentic-brands-lines-up-banks-for-new-york-ipo-sky-news-reports-5069608",
-   "time": "2026-12-06T11:54:41Z"
-  },
-  {
    "title": "US gas giant says reforms could spark pipeline blitz to meet rising demand",
    "source": "Financial Times",
    "link": "https://www.ft.com/content/88880f3c-bff9-4041-a023-b68a0431502b?syn-25a6b1a6=1",
    "time": "2026-12-06T11:00:07Z"
-  },
-  {
-   "title": "Street calls weekly: hottest analyst rating changes, Nov. 30 to Dec. 4, 2026",
-   "source": "Investing.com",
-   "link": "https://www.investing.com/news/stock-market-news/street-calls-weekly-hottest-analyst-rating-changes-nov-30-to-dec-4-2026-93CH-5066672",
-   "time": "2026-12-06T10:00:02Z"
-  },
-  {
-   "title": "Bank of Japan informs government of plans to raise rates to 1.5% - Kyodo",
-   "source": "Investing.com",
-   "link": "https://www.investing.com/news/stock-market-news/bank-of-japan-informs-government-of-plans-to-raise-rates-to-15--kyodo-5069555",
-   "time": "2026-12-06T09:05:02Z"
   },
   {
    "title": "Could Buffett have thrived in a post-American world?",
@@ -188,58 +194,58 @@
    "time": "2026-12-06T03:55:19Z"
   },
   {
+   "title": "BAC DEADLINE NOTICE: ROSEN, A GLOBALLY RECOGNIZED LAW FIRM, Encourages Bank of America Corporation Investors to Secure Counsel Before Important December 15 Deadline in Securities Class Action - BAC",
+   "source": "Business Insider",
+   "link": "https://markets.businessinsider.com/news/stocks/bac-deadline-notice-rosen-a-globally-recognized-law-firm-encourages-bank-of-america-corporation-investors-to-secure-counsel-before-important-december-15-deadline-in-securities-class-action-bac-1036827063",
+   "time": "2026-12-06T03:20:00Z"
+  },
+  {
+   "title": "Next Point LLC Expands Sector-Specific M&A Advisory and Business Owner Education Initiatives for 2027",
+   "source": "Business Insider",
+   "link": "https://markets.businessinsider.com/news/stocks/next-point-llc-expands-sector-specific-m-a-advisory-and-business-owner-education-initiatives-for-2027-1036827061",
+   "time": "2026-12-06T02:43:40Z"
+  },
+  {
+   "title": "ROSEN, A LEADING NATIONAL FIRM, Encourages Portillo's Inc. Investors to Secure Counsel Before Important Deadline in Securities Class Action - PTLO",
+   "source": "Business Insider",
+   "link": "https://markets.businessinsider.com/news/stocks/rosen-a-leading-national-firm-encourages-portillos-inc.-investors-to-secure-counsel-before-important-deadline-in-securities-class-action-ptlo-1036827060",
+   "time": "2026-12-06T02:21:00Z"
+  },
+  {
+   "title": "ROSEN, A RANKED AND LEADING LAW FIRM, Encourages Medline Inc. Investors to Secure Counsel Before Important Deadline in Securities Class Action - MDLN",
+   "source": "Business Insider",
+   "link": "https://markets.businessinsider.com/news/stocks/rosen-a-ranked-and-leading-law-firm-encourages-medline-inc.-investors-to-secure-counsel-before-important-deadline-in-securities-class-action-mdln-1036827059",
+   "time": "2026-12-06T01:35:00Z"
+  },
+  {
+   "title": "ILLR FINAL DEADLINE: ROSEN, RECOGNIZED INVESTOR COUNSEL, Encourages Triller Group Inc. Investors to Secure Counsel Before Important December 14 Deadline in Securities Class Action - ILLR",
+   "source": "Business Insider",
+   "link": "https://markets.businessinsider.com/news/stocks/illr-final-deadline-rosen-recognized-investor-counsel-encourages-triller-group-inc.-investors-to-secure-counsel-before-important-december-14-deadline-in-securities-class-action-illr-1036827056",
+   "time": "2026-12-06T01:23:00Z"
+  },
+  {
+   "title": "GIL DEADLINE NOTICE: ROSEN, LEADING INVESTOR COUNSEL, Encourages Gildan Activewear Inc. Investors to Secure Counsel Before Important December 14 Deadline in Securities Class Action First Filed by...",
+   "source": "Business Insider",
+   "link": "https://markets.businessinsider.com/news/stocks/gil-deadline-notice-rosen-leading-investor-counsel-encourages-gildan-activewear-inc.-investors-to-secure-counsel-before-important-december-14-deadline-in-securities-class-action-first-filed-by-the-firm-gil-1036827057",
+   "time": "2026-12-06T01:17:00Z"
+  },
+  {
+   "title": "ROSEN, RECOGNIZED INVESTOR RIGHTS COUNSEL, Encourages Guggenheim Strategic Opportunities Fund Investors to Secure Counsel Before Important Deadline in Securities Class Action - GOF",
+   "source": "Business Insider",
+   "link": "https://markets.businessinsider.com/news/stocks/rosen-recognized-investor-rights-counsel-encourages-guggenheim-strategic-opportunities-fund-investors-to-secure-counsel-before-important-deadline-in-securities-class-action-gof-1036827058",
+   "time": "2026-12-06T01:13:00Z"
+  },
+  {
+   "title": "ROSEN, A TOP-RANKED LAW FIRM, Encourages Lennar Corporation Investors to Secure Counsel Before Important Deadline in Securities Class Action - LEN",
+   "source": "Business Insider",
+   "link": "https://markets.businessinsider.com/news/stocks/rosen-a-topranked-law-firm-encourages-lennar-corporation-investors-to-secure-counsel-before-important-deadline-in-securities-class-action-len-1036827055",
+   "time": "2026-12-06T00:17:00Z"
+  },
+  {
    "title": "Apollo settles lawsuit over alleged sweetheart tax deal for founders",
    "source": "Financial Times",
    "link": "https://www.ft.com/content/39e3b81f-9a41-4e77-b1cf-cc75ca863a0a?syn-25a6b1a6=1",
    "time": "2026-12-05T21:31:08Z"
-  },
-  {
-   "title": "ROSEN, A GLOBALLY RESPECTED LAW FIRM, Encourages EyePoint, Inc. Investors to Secure Counsel Before Important Deadline in Securities Class Action Lawsuit - EYPT",
-   "source": "Business Insider",
-   "link": "https://markets.businessinsider.com/news/stocks/rosen-a-globally-respected-law-firm-encourages-eyepoint-inc.-investors-to-secure-counsel-before-important-deadline-in-securities-class-action-lawsuit-eypt-1036827030",
-   "time": "2026-12-05T19:00:00Z"
-  },
-  {
-   "title": "ROSEN, SKILLED INVESTOR COUNSEL, Encourages GoodRx Holdings, Inc. Investors to Inquire About Securities Class Action Investigation - GDRX",
-   "source": "Business Insider",
-   "link": "https://markets.businessinsider.com/news/stocks/rosen-skilled-investor-counsel-encourages-goodrx-holdings-inc.-investors-to-inquire-about-securities-class-action-investigation-gdrx-1036827029",
-   "time": "2026-12-05T18:45:00Z"
-  },
-  {
-   "title": "ROSEN, LEADING TRIAL ATTORNEYS, Encourages Yiren Digital Ltd. Investors to Secure Counsel Before Important Deadline in Securities Class Action First Filed by the Firm - YRD",
-   "source": "Business Insider",
-   "link": "https://markets.businessinsider.com/news/stocks/rosen-leading-trial-attorneys-encourages-yiren-digital-ltd.-investors-to-secure-counsel-before-important-deadline-in-securities-class-action-first-filed-by-the-firm-yrd-1036793789",
-   "time": "2026-12-05T18:40:00Z"
-  },
-  {
-   "title": "ROSEN, NATIONAL TRIAL LAWYERS, Encourages UP Fintech Holding Limited Investors to Secure Counsel Before Important Deadline in Securities Class Action First Filed by the Firm - TIGR",
-   "source": "Business Insider",
-   "link": "https://markets.businessinsider.com/news/stocks/rosen-national-trial-lawyers-encourages-up-fintech-holding-limited-investors-to-secure-counsel-before-important-deadline-in-securities-class-action-first-filed-by-the-firm-tigr-1036827007",
-   "time": "2026-12-05T18:28:00Z"
-  },
-  {
-   "title": "ROSEN, TRUSTED INVESTOR COUNSEL, Encourages Fervo Energy Company Investors to Secure Counsel Before Important Deadline in Securities Class Action - FRVO",
-   "source": "Business Insider",
-   "link": "https://markets.businessinsider.com/news/stocks/rosen-trusted-investor-counsel-encourages-fervo-energy-company-investors-to-secure-counsel-before-important-deadline-in-securities-class-action-frvo-1036827005",
-   "time": "2026-12-05T18:23:00Z"
-  },
-  {
-   "title": "ROSEN, SKILLED INVESTOR COUNSEL, Encourages Alphabet Inc. Investors to Secure Counsel in Securities Class Action - GOOGL, GOOG, GOOGM, GOOGN",
-   "source": "Business Insider",
-   "link": "https://markets.businessinsider.com/news/stocks/rosen-skilled-investor-counsel-encourages-alphabet-inc.-investors-to-secure-counsel-in-securities-class-action-googl-goog-googm-googn-1036806758",
-   "time": "2026-12-05T18:19:00Z"
-  },
-  {
-   "title": "QBTS FINAL DEADLINE: ROSEN, A LEADING NATIONAL FIRM, Encourages D-Wave Quantum Inc. Investors to Secure Counsel Before Important Deadline in Securities Class Action - QBTS",
-   "source": "Business Insider",
-   "link": "https://markets.businessinsider.com/news/stocks/qbts-final-deadline-rosen-a-leading-national-firm-encourages-dwave-quantum-inc.-investors-to-secure-counsel-before-important-deadline-in-securities-class-action-qbts-1036822293",
-   "time": "2026-12-05T18:10:00Z"
-  },
-  {
-   "title": "Anthropic and OpenAI say they worked together to alert the government to cryptographic threats",
-   "source": "Business Insider",
-   "link": "https://www.businessinsider.com/anthropic-openai-nsa-disclosure-cryptography-2026-12",
-   "time": "2026-12-05T18:04:00Z"
   },
   {
    "title": "Bitcoin drop just triggered a chart pattern that portends further losses",
@@ -318,18 +324,6 @@
    "source": "The Economist",
    "link": "https://www.economist.com/finance-and-economics/2026/12/03/diversifying-supply-chains-is-hard-just-ask-europe",
    "time": "2026-12-03T10:19:15Z"
-  },
-  {
-   "title": "Unpacking Warren Buffett\u2019s remarkable record",
-   "source": "The Economist",
-   "link": "https://www.economist.com/finance-and-economics/2026/12/02/unpacking-warren-buffetts-remarkable-record",
-   "time": "2026-12-02T22:49:25Z"
-  },
-  {
-   "title": "SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers",
-   "source": "SEC",
-   "link": "https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers",
-   "time": "2026-12-02T18:15:00Z"
   }
  ],
  "errors": []
