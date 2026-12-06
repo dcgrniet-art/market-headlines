@@ -1,6 +1,96 @@
 {
- "updated": "2026-12-05T23:17:48Z",
+ "updated": "2026-12-06T07:39:07Z",
  "items": [
+  {
+   "title": "Australia House Auctions Struggle as Property Downturn Deepens",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-06/australia-house-auctions-struggle-as-property-downturn-deepens",
+   "time": "2026-12-06T05:07:05Z"
+  },
+  {
+   "title": "Israel\u2019s Eisenkot faces deadline in bid to end Netanyahu era",
+   "source": "Investing.com",
+   "link": "https://www.investing.com/news/stock-market-news/israels-eisenkot-faces-deadline-in-bid-to-end-netanyahu-era-5069441",
+   "time": "2026-12-06T05:06:17Z"
+  },
+  {
+   "title": "Could Buffett have thrived in a post-American world?",
+   "source": "Financial Times",
+   "link": "https://www.ft.com/content/b14e945f-e862-4751-a485-6bd7e7355a81?syn-25a6b1a6=1",
+   "time": "2026-12-06T05:01:47Z"
+  },
+  {
+   "title": "Wall Street prepares to pull an all-nighter on stock trading",
+   "source": "Financial Times",
+   "link": "https://www.ft.com/content/bc842478-fa8b-45c4-b277-7ae26898cf2f?syn-25a6b1a6=1",
+   "time": "2026-12-06T05:00:15Z"
+  },
+  {
+   "title": "How the US dollar\u2019s \u2018yield supremacy\u2019 shook off the bears",
+   "source": "Financial Times",
+   "link": "https://www.ft.com/content/207ea02a-e716-417e-b04a-4e5a3d66e094?syn-25a6b1a6=1",
+   "time": "2026-12-06T05:00:07Z"
+  },
+  {
+   "title": "Can France\u2019s biggest private equity firm preserve its independence?",
+   "source": "Financial Times",
+   "link": "https://www.ft.com/content/af7f4fc9-dbde-441d-b14c-77324cf3b2d0?syn-25a6b1a6=1",
+   "time": "2026-12-06T05:00:07Z"
+  },
+  {
+   "title": "Singapore on the hunt for energy security deals",
+   "source": "Financial Times",
+   "link": "https://www.ft.com/content/f871b662-ec4c-470f-9729-6d45dee76bd4?syn-25a6b1a6=1",
+   "time": "2026-12-06T03:55:19Z"
+  },
+  {
+   "title": "Is the tech sell-off creating buying opportunities? UBS highlights key risks",
+   "source": "Investing.com",
+   "link": "https://www.investing.com/news/stock-market-news/is-the-tech-selloff-creating-buying-opportunities-ubs-highlights-key-risks-5069398",
+   "time": "2026-12-06T03:01:15Z"
+  },
+  {
+   "title": "Eight killed after militants take hostages at Barrick mine in Pakistan",
+   "source": "Seeking Alpha",
+   "link": "https://seekingalpha.com/news/4679776-eight-killed-after-militants-take-hostages-at-barrick-mine-in-pakistan?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "time": "2026-12-06T01:44:47Z"
+  },
+  {
+   "title": "China\u2019s leading fund managers diversify beyond AI after sharp tech selloff",
+   "source": "Investing.com",
+   "link": "https://www.investing.com/news/stock-market-news/chinas-leading-fund-managers-diversify-beyond-ai-after-sharp-tech-selloff-5069377",
+   "time": "2026-12-06T01:43:35Z"
+  },
+  {
+   "title": "US Stocks to Trade Nearly 24 Hours: What Asian Investors Need to Know",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-06/us-stocks-to-trade-nearly-24-hours-what-asian-investors-need-to-know",
+   "time": "2026-12-06T01:00:00Z"
+  },
+  {
+   "title": "US defense chief presses for massive Pentagon spending boost",
+   "source": "Investing.com",
+   "link": "https://www.investing.com/news/stock-market-news/us-defense-chief-presses-for-massive-pentagon-spending-boost-5069353",
+   "time": "2026-12-06T00:30:21Z"
+  },
+  {
+   "title": "Iran to Lose All Oil Revenue by End of Year, CIA Chief Says",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-06/iran-to-lose-all-oil-revenue-by-end-of-year-cia-chief-says",
+   "time": "2026-12-06T00:13:07Z"
+  },
+  {
+   "title": "China\u2019s Top Fund Managers Pivot Beyond AI After Painful Reversal",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-06/china-s-top-fund-managers-pivot-beyond-ai-after-painful-reversal",
+   "time": "2026-12-06T00:00:00Z"
+  },
+  {
+   "title": "These 4 drivers will support European stocks in 2027: HSBC",
+   "source": "Investing.com",
+   "link": "https://www.investing.com/news/stock-market-news/these-4-drivers-will-support-european-stocks-in-2027-hsbc-5069333",
+   "time": "2026-12-05T23:58:47Z"
+  },
   {
    "title": "Australian, South African nationals among eight killed in Pakistan\u2019s Barrick\u2019s gold mine attack",
    "source": "Investing.com",
@@ -122,24 +212,6 @@
    "time": "2026-12-05T18:04:00Z"
   },
   {
-   "title": "China-linked hackers behind AI-powered breaches at US agencies, NYT reports",
-   "source": "Investing.com",
-   "link": "https://www.investing.com/news/stock-market-news/anthropic-and-openai-systems-vulnerable-to-chinese-state-hackers-ft-reports-5067924",
-   "time": "2026-12-05T17:54:23Z"
-  },
-  {
-   "title": "Anthropic, OpenAI to speed up migration to post-quantum cryptography",
-   "source": "Seeking Alpha",
-   "link": "https://seekingalpha.com/news/4679772-anthropic-openai-ready-post-quantum-cryptography?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "time": "2026-12-05T17:52:57Z"
-  },
-  {
-   "title": "Mercedes-Benz seals \u20ac7 bln German investment deal with unions",
-   "source": "Investing.com",
-   "link": "https://www.investing.com/news/stock-market-news/mercedesbenz-seals-7-bln-german-investment-deal-with-unions-5069078",
-   "time": "2026-12-05T17:33:54Z"
-  },
-  {
    "title": "Pointed! Bloomberg\u2019s Weekly News Quiz For Risk-Takers",
    "source": "Bloomberg",
    "link": "https://www.bloomberg.com/news/videos/2026-12-05/pointed-bloomberg-s-weekly-news-quiz-for-risk-takers-video",
@@ -150,48 +222,6 @@
    "source": "Bloomberg",
    "link": "https://www.bloomberg.com/news/videos/2026-12-05/by-the-way-headlines-you-may-have-missed-video",
    "time": "2026-12-05T16:23:17Z"
-  },
-  {
-   "title": "Old Bitcoin Wallets Move $1.2 Billion, Rattling Crypto Market",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-05/old-bitcoin-wallets-move-1-2-billion-rattling-crypto-market",
-   "time": "2026-12-05T16:00:06Z"
-  },
-  {
-   "title": "Investing.com\u2019s stocks to watch in the week ahead: December 7\u201311, 2026",
-   "source": "Investing.com",
-   "link": "https://www.investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-711-2026-5069001",
-   "time": "2026-12-05T15:59:44Z"
-  },
-  {
-   "title": "Musk says large AI chip rental prices are rising as small-cluster rates fall",
-   "source": "Investing.com",
-   "link": "https://www.investing.com/news/stock-market-news/musk-says-large-ai-chip-rental-prices-are-rising-as-smallcluster-rates-fall-5069000",
-   "time": "2026-12-05T15:58:30Z"
-  },
-  {
-   "title": "Supreme Court Weighs Gun Bans and Deportation Rules",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-05/supreme-court-weighs-gun-bans-and-deportation-rules-video",
-   "time": "2026-12-05T15:54:36Z"
-  },
-  {
-   "title": "Turnberry\u2019s Soffer Says Art Basel Miami Has Helped Transform City",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-05/turnberry-s-soffer-art-basel-miami-helps-transform-city-video",
-   "time": "2026-12-05T15:38:35Z"
-  },
-  {
-   "title": "Former Ambassadors Weigh Trump\u2019s Global Strategy",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-05/former-ambassadors-weigh-trump-s-global-strategy-video",
-   "time": "2026-12-05T15:11:25Z"
-  },
-  {
-   "title": "Google, Mozilla move to ditch widely used cryptographic standard after NSA warning",
-   "source": "Investing.com",
-   "link": "https://www.investing.com/news/stock-market-news/google-mozilla-move-to-ditch-widely-used-cryptographic-standard-after-nsa-warning-5068358",
-   "time": "2026-12-05T14:30:21Z"
   },
   {
    "title": "Bitcoin drop just triggered a chart pattern that portends further losses",
@@ -222,36 +252,6 @@
    "source": "Financial Times",
    "link": "https://www.ft.com/content/69f9f605-0ec0-43fd-826a-afd0f077c5dd?syn-25a6b1a6=1",
    "time": "2026-12-05T10:30:08Z"
-  },
-  {
-   "title": "How long can investors continue to buy the dip?",
-   "source": "Financial Times",
-   "link": "https://www.ft.com/content/44e59c50-8197-49a9-a835-f048f0e5b0a5?syn-25a6b1a6=1",
-   "time": "2026-12-05T05:01:15Z"
-  },
-  {
-   "title": "Airtel Money shows London still has emerging-market pull",
-   "source": "Financial Times",
-   "link": "https://www.ft.com/content/ecee1909-457b-4fa8-88f4-920d87873f3f?syn-25a6b1a6=1",
-   "time": "2026-12-05T05:01:06Z"
-  },
-  {
-   "title": "Does the AI panic mean it\u2019s time to stash cash under the mattress?",
-   "source": "Financial Times",
-   "link": "https://www.ft.com/content/73a59c73-89c8-4898-a19b-6e7fa5f64344?syn-25a6b1a6=1",
-   "time": "2026-12-05T05:01:06Z"
-  },
-  {
-   "title": "It\u2019s time to abolish stamp duty \u2014 a 300-year-old drag on growth",
-   "source": "Financial Times",
-   "link": "https://www.ft.com/content/aaf7c1e2-b7e0-453c-9940-e2363c844119?syn-25a6b1a6=1",
-   "time": "2026-12-05T05:01:06Z"
-  },
-  {
-   "title": "Global pension plans shift away from US assets",
-   "source": "Financial Times",
-   "link": "https://www.ft.com/content/82d522b8-979d-40cb-b563-714e69a2e72a?syn-25a6b1a6=1",
-   "time": "2026-12-05T05:01:06Z"
   },
   {
    "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
