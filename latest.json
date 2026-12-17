@@ -1,125 +1,179 @@
 {
- "updated": "2026-12-17T17:11:01Z",
+ "updated": "2026-12-17T21:20:50Z",
  "items": [
   {
-   "title": "Only two Mag-7 stocks made JPMorgan\u2019s top picks list. Nvidia wasn't one of them",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/17/jpmorgan-2027-stock-picks-nvidia-broadcom.html",
-   "time": "2026-12-17T17:09:26Z"
-  },
-  {
-   "title": "Moderna and Merck say bladder cancer vaccine trial suggests broader use, shares rise",
-   "source": "Investing.com",
-   "link": "https://www.investing.com/news/stock-market-news/moderna-and-merck-say-midstage-bladder-cancer-vaccine-trial-results-encouraging-shares-jump-5092688",
-   "time": "2026-12-17T17:01:55Z"
-  },
-  {
-   "title": "Scout Motors to build new Audi vehicle in the US",
-   "source": "Investing.com",
-   "link": "https://www.investing.com/news/stock-market-news/scout-motors-to-build-new-audi-vehicle-in-the-us-5093171",
-   "time": "2026-12-17T17:01:08Z"
-  },
-  {
-   "title": "General Mills reiterates annual forecasts; high costs to keep profit at lower end",
-   "source": "Investing.com",
-   "link": "https://www.investing.com/news/stock-market-news/general-mills-beats-secondquarter-profit-estimates-5092342",
-   "time": "2026-12-17T17:00:50Z"
-  },
-  {
-   "title": "Sweden stocks higher at close of trade; OMX Stockholm 30 up 1.07%",
-   "source": "Investing.com",
-   "link": "https://www.investing.com/news/stock-market-news/sweden-stocks-higher-at-close-of-trade-omx-stockholm-30-up-107-5093167",
-   "time": "2026-12-17T17:00:28Z"
-  },
-  {
-   "title": "Finland stocks higher at close of trade; OMX Helsinki 25 up 1.37%",
-   "source": "Investing.com",
-   "link": "https://www.investing.com/news/stock-market-news/finland-stocks-higher-at-close-of-trade-omx-helsinki-25-up-137-5093160",
-   "time": "2026-12-17T17:00:04Z"
-  },
-  {
-   "title": "Nasdaq rises more than 3% as U.S. stocks fight to sustain a December rally",
+   "title": "Micron declares $0.15 dividend",
    "source": "Seeking Alpha",
-   "link": "https://seekingalpha.com/news/4683879-sp500-dow-jones-nasdaq-composite-stock-market?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "time": "2026-12-17T16:59:36Z"
+   "link": "https://seekingalpha.com/news/4684108-micron-declares-0_15-dividend?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "time": "2026-12-17T21:15:55Z"
+  },
+  {
+   "title": "Short sellers are \u2018generally short-term wrong but long-term right,\u2019 says S3 Partners\u2019 Bob Sloan",
+   "source": "Seeking Alpha",
+   "link": "https://seekingalpha.com/news/4684106-short-sellers-are-generally-short-term-wrong-but-long-term-right-says-s3-partners-bob-sloan?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "time": "2026-12-17T21:15:01Z"
+  },
+  {
+   "title": "Beyond LLMs: Large quantitative models could quadruple AI market to $15T",
+   "source": "Seeking Alpha",
+   "link": "https://seekingalpha.com/news/4684100-beyond-llms-large-quantitative-models-could-quadruple-ai-market-to-15t?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "time": "2026-12-17T21:14:08Z"
+  },
+  {
+   "title": "S&P 500 soars over 3%, Nasdaq jumps more than 4% on resurgent AI trade",
+   "source": "Investing.com",
+   "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-upbeat-after-tech-rebound-boosts-wall-st-5091347",
+   "time": "2026-12-17T21:13:37Z"
   },
   {
    "title": "Nasdaq soars as traders pivot back into AI stocks in late-year rally",
    "source": "Financial Times",
    "link": "https://www.ft.com/content/ad0b0a5c-df5c-404d-94d9-3af2a0d99584?syn-25a6b1a6=1",
-   "time": "2026-12-17T16:57:12Z"
+   "time": "2026-12-17T21:13:00Z"
   },
   {
-   "title": "IREN Limited advances 12% amid a broad technology rally",
-   "source": "Seeking Alpha",
-   "link": "https://seekingalpha.com/news/4683982-iren-limited-advances-12-percent-amid-a-broad-technology-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "time": "2026-12-17T16:56:19Z"
-  },
-  {
-   "title": "Rackspace Technology rallies 23% amid broad market gains",
-   "source": "Seeking Alpha",
-   "link": "https://seekingalpha.com/news/4683909-rackspace-technology-rallies-23-percent-amid-broad-market-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "time": "2026-12-17T16:55:32Z"
-  },
-  {
-   "title": "Navitas Semiconductor advances 11% alongside broad market gains",
-   "source": "Seeking Alpha",
-   "link": "https://seekingalpha.com/news/4683928-navitas-semiconductor-advances-11-percent-alongside-broad-market-gains?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "time": "2026-12-17T16:54:59Z"
-  },
-  {
-   "title": "ASE Technology Holding advances 8% amid broad market strength",
-   "source": "Seeking Alpha",
-   "link": "https://seekingalpha.com/news/4683981-ase-technology-holding-advances-8-percent-amid-broad-market-strength?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "time": "2026-12-17T16:54:18Z"
-  },
-  {
-   "title": "Kopin Corporation gains 11% as shares rebound alongside broad market rally",
-   "source": "Seeking Alpha",
-   "link": "https://seekingalpha.com/news/4683967-kopin-corporation-gains-11-percent-as-shares-rebound-alongside-broad-market-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "time": "2026-12-17T16:53:46Z"
-  },
-  {
-   "title": "Hudson Pacific Properties advances 13% with Google lease expansion at Rincon Center",
-   "source": "Seeking Alpha",
-   "link": "https://seekingalpha.com/news/4683979-hudson-pacific-properties-advances-13-percent-with-google-lease-expansion-at-rincon-center?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
-   "time": "2026-12-17T16:53:00Z"
-  },
-  {
-   "title": "RTX\u2019s Raytheon to make Patriot fire units for Germany in $1.9 billion deal",
+   "title": "Vail Resorts backs Chapek\u2019s election to board, handing Oasis victory in proxy fight",
    "source": "Investing.com",
-   "link": "https://www.investing.com/news/stock-market-news/rtxs-raytheon-to-make-patriot-fire-units-for-germany-in-19-billion-deal-5093145",
-   "time": "2026-12-17T16:43:28Z"
+   "link": "https://www.investing.com/news/stock-market-news/vail-resorts-backs-chapeks-election-to-board-marking-shift-in-oasis-proxy-fight-5093409",
+   "time": "2026-12-17T21:12:50Z"
   },
   {
-   "title": "Micron deepens US chipmaking push with $25 billion New York investment",
+   "title": "Micron forecasts second-quarter revenue above estimates on steady memory chip demand",
    "source": "Investing.com",
-   "link": "https://www.investing.com/news/stock-market-news/micron-deepens-us-chipmaking-push-with-25-billion-new-york-investment-5093144",
-   "time": "2026-12-17T16:42:58Z"
+   "link": "https://www.investing.com/news/stock-market-news/micron-forecasts-secondquarter-revenue-above-estimates-on-steady-memory-chip-demand-5093496",
+   "time": "2026-12-17T21:12:37Z"
   },
   {
-   "title": "Petroperu Closes Up to $2 Billion Financing Deal Led by JPMorgan, Citi",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-17/petroperu-closes-up-to-2-billion-financing-deal-led-by-jpmorgan-citi",
-   "time": "2026-12-17T16:42:49Z"
-  },
-  {
-   "title": "Airlines turn to AI to boost ticket revenue, raising fears over fares and privacy",
+   "title": "LIS Technologies raises $18.6M in Nasdaq IPO at $6 per share",
    "source": "Investing.com",
-   "link": "https://www.investing.com/news/stock-market-news/airlines-turn-to-ai-to-boost-ticket-revenue-raising-fears-over-fares-and-privacy-5092127",
-   "time": "2026-12-17T16:42:44Z"
+   "link": "https://www.investing.com/news/stock-market-news/lis-technologies-raises-186m-in-nasdaq-ipo-at-6-per-share-432SI-5093466",
+   "time": "2026-12-17T21:12:13Z"
   },
   {
-   "title": "La sequ\u00eda provocada por El Ni\u00f1o agrava la escasez de gas natural en Colombia",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-17/el-nino-lleva-al-limite-el-sistema-energetico-colombiano-video",
-   "time": "2026-12-17T16:42:27Z"
+   "title": "Old National Bancorp increases share buyback plan to $700M",
+   "source": "Seeking Alpha",
+   "link": "https://seekingalpha.com/news/4684097-old-national-bancorp-increases-share-buyback-plan-to-700m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "time": "2026-12-17T21:11:03Z"
   },
   {
-   "title": "Looming $7.6 Trillion Options \u2018Witching\u2019 Is Largest in History",
+   "title": "Good Times Restaurants Q4 GAAP EPS of -$0.05, revenue of $31.62M",
+   "source": "Seeking Alpha",
+   "link": "https://seekingalpha.com/news/4684102-good-times-restaurants-q4-gaap-eps-of--005-revenue-of-3162m?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "time": "2026-12-17T21:10:25Z"
+  },
+  {
+   "title": "Jyong Biotech GAAP EPS of -$0.05",
+   "source": "Seeking Alpha",
+   "link": "https://seekingalpha.com/news/4684103-jyong-biotech-gaap-eps-of-0_05?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "time": "2026-12-17T21:10:05Z"
+  },
+  {
+   "title": "Nasdaq ends +4% as U.S. stocks sustain a tech-led rally",
+   "source": "Seeking Alpha",
+   "link": "https://seekingalpha.com/news/4684081-nasdaq-ends-4-as-us-stocks-sustain-a-tech-led-rally?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+   "time": "2026-12-17T21:08:48Z"
+  },
+  {
+   "title": "Bonds could have a \u2018sneakily good year\u2019 in 2027. Where to invest now.",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/17/credit-market-outlook-2027.html",
+   "time": "2026-12-17T20:58:23Z"
+  },
+  {
+   "title": "Elliott ramps up pressure on PepsiCo, weighs board nominations - WSJ",
+   "source": "Investing.com",
+   "link": "https://www.investing.com/news/stock-market-news/elliott-ramps-up-pressure-on-pepsico-weighs-board-nominations--wsj-5093453",
+   "time": "2026-12-17T20:54:54Z"
+  },
+  {
+   "title": "French carrier CMA CGM, Los Angeles port to invest $1 billion to expand container terminal",
+   "source": "Investing.com",
+   "link": "https://www.investing.com/news/stock-market-news/french-carrier-cma-cgm-los-angeles-port-to-invest-1-billion-to-expand-container-terminal-5093454",
+   "time": "2026-12-17T20:54:35Z"
+  },
+  {
+   "title": "Billionaire Patrick Drahi to lose control of Optimum Communications in bankruptcy",
+   "source": "Investing.com",
+   "link": "https://www.investing.com/news/stock-market-news/drahis-optimum-communications-files-for-bankruptcy-5091763",
+   "time": "2026-12-17T20:54:20Z"
+  },
+  {
+   "title": "Brazil\u2019s CSN seeks up to $1 billion loan - Bloomberg",
+   "source": "Investing.com",
+   "link": "https://www.investing.com/news/stock-market-news/brazils-csn-seeks-up-to-1-billion-loan--bloomberg-93CH-5093445",
+   "time": "2026-12-17T20:49:49Z"
+  },
+  {
+   "title": "ETFs Just Had Their Biggest Year Ever",
    "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-17/looming-7-6-trillion-options-witching-is-largest-in-history",
-   "time": "2026-12-17T16:40:58Z"
+   "link": "https://www.bloomberg.com/news/articles/2026-12-17/etfs-just-had-their-biggest-year-ever",
+   "time": "2026-12-17T20:48:01Z"
+  },
+  {
+   "title": "Yardeni Sees Bull Market Continuing Into 2027",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-17/yardeni-sees-bull-market-continuing-into-2027-video",
+   "time": "2026-12-17T20:47:40Z"
+  },
+  {
+   "title": "Epstein Veto, Lutnick Hearing Show Rifts Between Trump, GOP",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-17/epstein-veto-shows-rift-between-trump-gop-video",
+   "time": "2026-12-17T20:42:00Z"
+  },
+  {
+   "title": "Senators Probe \u2018Favored\u2019 SpaceX Treatment in Broadband Program",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-17/senators-probe-favored-spacex-treatment-in-broadband-program",
+   "time": "2026-12-17T20:40:34Z"
+  },
+  {
+   "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+   "source": "Federal Reserve",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+   "time": "2026-12-17T20:30:00Z"
+  },
+  {
+   "title": "Citi Hires RBC\u2019s Rosenbaum to Run Industrials Investment Banking",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-17/citi-hires-rbc-s-rosenbaum-to-run-industrials-investment-banking",
+   "time": "2026-12-17T20:02:41Z"
+  },
+  {
+   "title": "BlackRock (BLK) Hawks POWR Coffee Beans, SOXX Potato Chips in New York Pop-Up",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/newsletters/2026-12-17/blackrock-blk-hawks-powr-coffee-beans-soxx-potato-chips-in-new-york-pop-up",
+   "time": "2026-12-17T19:57:09Z"
+  },
+  {
+   "title": "Citi upgrades this dollar store on low-income spending improvement as wealthy take hit from stagnant market",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/17/dollar-general-is-bound-for-a-boost-in-2027-citi-says.html",
+   "time": "2026-12-17T19:50:13Z"
+  },
+  {
+   "title": "A Classic Victim of the \u201cBig K\u201d",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/newsletters/2026-12-17/a-classic-victim-of-the-big-k",
+   "time": "2026-12-17T19:43:25Z"
+  },
+  {
+   "title": "Heritage Pitches Plan to Win Back Voters, Floats Project 2029",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-17/heritage-pitches-plan-to-win-back-voters-floats-project-2029",
+   "time": "2026-12-17T18:55:24Z"
+  },
+  {
+   "title": "Sezzle's skeptics see a subprime lender. This holiday season could prove them wrong",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/17/sezzle-stock-subscriptions-credit-risk.html",
+   "time": "2026-12-17T18:02:03Z"
+  },
+  {
+   "title": "Only two Mag-7 stocks made JPMorgan\u2019s top picks list. Nvidia wasn't one of them",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/17/jpmorgan-2027-stock-picks-nvidia-broadcom.html",
+   "time": "2026-12-17T17:09:26Z"
   },
   {
    "title": "Josh Brown says this Best Stock is the perfect combination of secular growth and defensiveness",
@@ -140,40 +194,10 @@
    "time": "2026-12-17T16:00:00Z"
   },
   {
-   "title": "Foreign Demand for Canadian Government Bonds Sets Record High",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-17/foreign-demand-for-canadian-government-bonds-sets-record-high",
-   "time": "2026-12-17T15:40:31Z"
-  },
-  {
-   "title": "Brazil Seeks to Move Master-Linked Liabilities Off BRB\u2019s Books",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-17/brazil-seeks-to-move-master-linked-liabilities-off-brb-s-books",
-   "time": "2026-12-17T15:25:00Z"
-  },
-  {
-   "title": "Bailey Says BOE 'Can't Rule Out' Rate Hikes in Future",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-17/bailey-says-boe-can-t-rule-out-rate-hikes-in-future-video",
-   "time": "2026-12-17T15:23:36Z"
-  },
-  {
    "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
    "time": "2026-12-17T15:09:51Z"
-  },
-  {
-   "title": "Struggling Wittenberg University Gets Bond Lifeline With Strings Attached",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-17/struggling-wittenberg-university-gets-bond-lifeline-with-strings-attached",
-   "time": "2026-12-17T14:30:00Z"
-  },
-  {
-   "title": "Julius Baer Settles With Staffer Who Alleged Iran, Russia Ties",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-17/julius-baer-settles-with-staffer-who-alleged-iran-russia-ties",
-   "time": "2026-12-17T14:18:24Z"
   },
   {
    "title": "JPMorgan says Wells Fargo is the best bank to buy at a tough time for the sector",
@@ -204,12 +228,6 @@
    "source": "The Economist",
    "link": "https://www.economist.com/finance-and-economics/2026/12/17/indians-are-borrowing-against-their-family-gold",
    "time": "2026-12-17T09:35:00Z"
-  },
-  {
-   "title": "Modi\u2019s mega trade deals could turn India into a $2 trillion export powerhouse",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
-   "time": "2026-12-17T08:56:23Z"
   },
   {
    "title": "Europe\u2019s monetary plumbing",
@@ -246,18 +264,6 @@
    "source": "Financial Times",
    "link": "https://www.ft.com/content/4ee03488-a81c-4dad-91e3-bf3e5d8b79a3?syn-25a6b1a6=1",
    "time": "2026-12-17T05:00:16Z"
-  },
-  {
-   "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
-   "time": "2026-12-17T03:52:12Z"
-  },
-  {
-   "title": "Europe\u2019s major central banks poised to follow the Fed with year-end rate hikes",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
-   "time": "2026-12-17T00:01:01Z"
   },
   {
    "title": "How the Grinch stole China\u2019s consumer spending",
